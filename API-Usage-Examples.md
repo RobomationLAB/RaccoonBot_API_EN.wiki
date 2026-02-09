@@ -5,7 +5,7 @@ You can learn how to utilize the API by running the examples one by one.
 
 <br>
 
-# 1. Checking Joint Range
+# 1. Check Joint Range
 
 ### ✅ Example - Understanding RaccoonBot Joint Motion Range
 This is an activity to manually move RaccoonBot's arm joints to check how far the robot can move in each direction.  
@@ -167,7 +167,7 @@ Reference poses play a very important role in robot initialization, storage, and
 ### ▶️ Activity Instructions 
 Set the joint angles suitable for each reference pose in the code and directly check what pose RaccoonBot moves to.
 
-1) Zero Position (Reference Point Pose)
+1) Zero Position (Reference Point Pose)  
 A pose where the angle of all joints is 0º.  
 It takes the form of lifting the arm "straight up".  
 Joint Angle Values: [0, 0, 0, 0]  
@@ -930,7 +930,7 @@ where "The joint pose changes, but the End-Effector direction does not change".
 1. Set Velocity Control Mode  
 Set RaccoonBot to Velocity Control Mode.  
 
-2. Activate Horizontal Lock of End-Effector Automatic Horizontal/Vertical Leveling Function  
+2. Activate Horizontal Lock of End-Effector  
 If you set the End-Effector Lock function to "Horizontal", Joint 4 is automatically controlled and always maintains a horizontal direction.  
 In this state, speed input for Joint 4 is ignored.  
 
@@ -983,7 +983,7 @@ wait(1000)
 
 ### ⚠️ Caution
 The Automatic Horizontal/Vertical Leveling Function is an auxiliary function,  
-so the pose correction response speed for robot arm movements may be somewhat slow.
+so the pose correction response speed for robot arm movements may be somewhat slow.  
 Use with caution in precise tasks.
 
 
