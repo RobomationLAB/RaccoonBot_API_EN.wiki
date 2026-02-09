@@ -7,7 +7,6 @@ It uses Bluetooth 5.0 communication and provides precise movement along with eas
 
 <br><br>
 
-
 # RaccoonBot Detailed Specifications
 
 ## Workspace
@@ -27,8 +26,8 @@ RaccoonBot operates based on the Base Coordinate System. <br>
 The origin of the robot base coordinate system is located on the user's work table plane, and the detailed directions can be seen in the figure below.<br>
 <div style="display:flex; gap:20px;">
     <img src="https://github.com/user-attachments/assets/f27b26c2-e0a2-4c02-8f72-ed9420e5c338" width="15%" height="15%" >
-    <img src="https://github.com/user-attachments/assets/78f2e275-88ec-4dc1-ba88-434b97837d0a" width="25%" height="25%" >
-    <img src="https://github.com/user-attachments/assets/598bc554-09d5-4da6-8cae-b0d98192544b" width="25%" height="25%" >
+    <img src="https://github.com/user-attachments/assets/e3bf9943-f383-4c68-a287-2e5079df91f1" width="25%" height="25%" >
+    <img src="https://github.com/user-attachments/assets/b3ede1ee-51a1-4aa1-8cea-69544f637297" width="25%" height="25%" >
 </div>
 
 <br><br>
@@ -47,7 +46,7 @@ These are used as size parameters for Kinematics/Inverse Kinematics calculations
 Detailed dimensions can be found in the figure below.  
 The center position of the end effector may vary slightly depending on the type of gripper.  
 
-<img src="https://github.com/user-attachments/assets/75db4a68-38e7-403c-b3ce-27d534c75818" width="60%" height="60%" >
+<img src="https://github.com/user-attachments/assets/d5bee2a6-a314-4c84-b0c0-67ad50a1d330" width="60%" height="60%" >
 <br>(Unit: mm) <br><br>
 <br>
 
