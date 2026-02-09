@@ -2,7 +2,7 @@
 
 [Joint Encoder Value](#joint-encoder-value)<br>
 [Signal Strength Value](#signal-strength-value)<br>
-[Battery, Charge Value](#battery-charge-value)
+[Battery, Charge State](#battery-charge-state)
 
 <br>
 
@@ -112,7 +112,7 @@ print(value)
 
 <br><br><br><br>
 
-# Battery, Charge Value
+# Battery, Charge State
 
 ## battery_state()
 
