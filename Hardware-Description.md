@@ -3,7 +3,7 @@
 RaccoonBot is an ultra-compact/lightweight 4-axis (4 DOF) robot arm optimized for robot education and research environments.  
 It uses Bluetooth 5.0 communication and provides precise movement along with easy connectivity.  
 <br>
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/b7eebe32-2735-4393-9676-3b0f03478dc5">
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/43354452-da28-46c1-9c09-dc4abf1b9648">
 
 <br><br>
 
