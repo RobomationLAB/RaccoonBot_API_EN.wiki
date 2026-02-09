@@ -9,7 +9,7 @@ Before you begin learning the RaccoonBot Python API, we highly recommend reading
 
 ![RaccoonBot_MainPage](https://github.com/user-attachments/assets/96bde97c-dc2f-4807-ba98-85707854b45f)
 
-If this is your first time installing Python, please click [**Python Installation Guide for Beginners**](https://github.com/RobomationLAB/RaccoonBot_API_EN/wiki/python-installation-guide-for-begineers).
+If this is your first time installing Python, please click [**Python Installation Guide for Beginners**](https://github.com/RobomationLAB/RaccoonBot_API_EN/wiki/python-installation-guide-for-beginners).
 
 To view API practical examples immediately without browsing the manual, please click [**API Usage Examples**](https://github.com/RobomationLAB/RaccoonBot_API_EN/wiki/api-usage-examples).
 
