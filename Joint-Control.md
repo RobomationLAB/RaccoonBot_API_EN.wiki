@@ -91,7 +91,7 @@ raccoon.velocity(0, 0, 0, 0)
 ## degree_to(joint, value, speed)
 
 Sets the angle of the selected joint and waits until the movement is complete.<br>
-If the input angle is outside the Raccoon robot's workspace, the angle of the selected joint is set to 0 degrees.
+If the input angle is outside the RaccoonBot's workspace, the angle of the selected joint is set to 0 degrees.
 
 ### Parameters
 
@@ -128,7 +128,7 @@ raccoon.degree_to(-1, 0, 100)
 ## degree_to(joint1, joint2, joint3, joint4, speed)
 
 Sets the angles of joints 1 to 4 simultaneously and waits until the movement is complete.<br>
-If the input angle for any joint is outside the Raccoon robot's workspace, that joint's angle is set to 0 degrees.
+If the input angle for any joint is outside the RaccoonBot's workspace, that joint's angle is set to 0 degrees.
 
 ### Parameters
 
@@ -162,7 +162,7 @@ raccoon.degree_to(0, -10, -140, 60, 50)
 ## degree_by(joint, value, speed)
 
 Sets the angle of the selected joint to a new angle by adding 'value' to the current angle and waits until the movement is complete.<br>
-If the new angle is outside the Raccoon robot's workspace, the angle of the selected joint is set to 0 degrees.
+If the new angle is outside the RaccoonBot's workspace, the angle of the selected joint is set to 0 degrees.
 
 ### Parameters
 
@@ -199,7 +199,7 @@ raccoon.degree_by(-1, 30, 100)
 ## degree_by(joint1, joint2, joint3, joint4, speed)
 
 For each joint from 1 to 4, simultaneously sets the angle to a new angle by adding the 'joint' value to the current angle and waits until the movement is complete.<br>
-If the new angle for any joint is outside the Raccoon robot's workspace, that joint's angle is set to 0 degrees.
+If the new angle for any joint is outside the RaccoonBot's workspace, that joint's angle is set to 0 degrees.
 
 ### Parameters
 
@@ -234,7 +234,7 @@ raccoon.degree_by(-30, 30, -60, 0, 50)
 
 Sets the angle of the selected joint.<br>
 However, unlike the [`degree_to()`](#degree_tojoint-value-speed) function, it does not wait for the movement to complete.<br>
-If the input angle is outside the Raccoon robot's workspace, the angle of the selected joint is set to 0 degrees.<br>
+If the input angle is outside the RaccoonBot's workspace, the angle of the selected joint is set to 0 degrees.<br>
 
 ### Parameters
 
@@ -272,7 +272,7 @@ raccoon.set_degree(-1, 0, 100)
 
 Sets the angles of joints 1 to 4 simultaneously.<br>
 However, unlike the [`degree_to()`](#degree_tojoint1-joint2-joint3-joint4-speed) function, it does not wait for the movement to complete.<br>
-If the input angle for any joint is outside the Raccoon robot's workspace, that joint's angle is set to 0 degrees.
+If the input angle for any joint is outside the RaccoonBot's workspace, that joint's angle is set to 0 degrees.
 
 ### Parameters
 
