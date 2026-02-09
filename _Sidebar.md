@@ -18,7 +18,7 @@
 - [Raccoon](https://github.com/RobomationLAB/RaccoonBot_API_EN/wiki/creation-and-disposal#raccoon)
 - [Raccoon(index)](https://github.com/RobomationLAB/RaccoonBot_API_EN/wiki/creation-and-disposal#raccoonindex)
 - [Raccoon(port_name)](https://github.com/RobomationLAB/RaccoonBot_API_EN/wiki/creation-and-disposal#raccoonport_name)
-- [Raccoon(index, port_name)](https://github.com/RobomationLAB/RaccoonBot_API_EN/wiki/creation-and-disposal#raccoonindexport_name)
+- [Raccoon(index, port_name)](https://github.com/RobomationLAB/RaccoonBot_API_EN/wiki/creation-and-disposal#raccoonindex-port_name)
 
 </details>
 
@@ -263,8 +263,8 @@
 
 <details>
     <summary>
-        <a href="https://github.com/RobomationLAB/RaccoonBot_API_EN/wiki/global-functions#disposal-parallel-execution-serial-port-output-callbacks">
-            Disposal, Parallel Execution, Serial Port Output, Callbacks
+        <a href="https://github.com/RobomationLAB/RaccoonBot_API_EN/wiki/global-functions#disposal-parallel-operation-port-output-callback-functions">
+            Disposal, Parallel Execution, Serial Port Output, Callback Functions
         </a>
     </summary>
 
