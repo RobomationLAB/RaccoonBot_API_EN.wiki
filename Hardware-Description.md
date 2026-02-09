@@ -33,6 +33,14 @@ The origin of the robot base coordinate system is located on the user's work tab
 
 <br><br>
 
+## Home Position
+Home Position refers to the reference position of RaccoonBot before it beings moving.<br>
+The exact angles of each joint are shown in the figure below.<br>
+
+<img src="https://github.com/user-attachments/assets/4208ae79-61bb-4d00-9474-b4d997548a60" width="50%" height="90%" >
+
+<br><br>
+
 ## Dimensions
 The overall dimensions of RaccoonBot are as follows.  
 These are used as size parameters for Kinematics/Inverse Kinematics calculations.  
